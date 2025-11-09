@@ -1,0 +1,129 @@
+@import "./_variables";
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 14rem;
+  background: #ffffff;
+  border-right: 1px solid #eee;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s ease-in-out;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem 1rem;
+
+  &.closed {
+    width: 4.5rem;
+    align-items: center;
+  }
+
+  .logoContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+    width: 100%;
+    padding-left: 0.3rem;
+    transition: all 0.3s ease;
+
+    img.logo {
+      width: 28px;
+      height: auto;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    h2.title {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 1.4rem;
+      color: #e6b980;
+      opacity: 0.9;
+      white-space: nowrap;
+      transition: opacity 0.3s ease;
+    }
+
+    &.closed h2.title {
+      opacity: 0;
+      width: 0;
+      pointer-events: none;
+    }
+  }
+
+  .contentsContainer {
+    width: 100%;
+    flex-grow: 1;
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        display: flex;
+        align-items: center;
+        border-radius: 0.8rem;
+        margin: 0.3rem 0;
+        overflow: hidden;
+        transition: background 0.3s ease;
+
+        a.link {
+          align-items: center;
+          display: flex;
+          gap: 1rem;
+          width: 100%;
+          padding-left: 0.5rem;
+          padding-top: 1rem;
+          padding-bottom: 1rem;
+          font-family: "Inter", sans-serif;
+          font-size: 1rem;
+          color: #666;
+          text-decoration: none;
+          transition: all 0.3s ease;
+
+          svg {
+            right: 30px;
+            flex-shrink: 0;
+            font-size: 1.1rem;
+            color: #aaa;
+            transition: color 0.3s ease;
+          }
+        }
+
+        a.link:hover {
+          background: #f2f2f2;
+          color: #8c72ff;
+        }
+
+        a.link:hover svg {
+          color: #8c72ff;
+        }
+
+        &.closed a.link {
+          background: #f9fafc;
+          color: #8c72ff;
+          font-weight: 600;
+        }
+
+        &.closed a.link svg {
+          color: #8c72ff;
+        }
+      }
+    }
+  }
+
+  &.closed .contentsContainer ul li a.link {
+    padding-left: 0.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  &.closed .contentsContainer ul li a.link span {
+    display: none;
+  }
+}
