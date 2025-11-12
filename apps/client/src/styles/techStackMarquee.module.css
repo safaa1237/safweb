@@ -1,0 +1,64 @@
+.techSection {
+  padding: 5rem 0;
+  text-align: center;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+.techMarqueeContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.techMarqueeRow {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.techMarqueeTrack {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scrollLeft 20s linear infinite;
+}
+
+.techMarqueeRowBottom .techMarqueeTrack {
+  animation: scrollRight 22s linear infinite;
+}
+
+.techItem {
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #c0c4c7;
+  margin: 0 2rem;
+  opacity: 0.9;
+  letter-spacing: 0.03em;
+  transition:
+    color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.techItem:hover {
+  color: #111;
+  opacity: 1;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}

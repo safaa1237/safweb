@@ -1,0 +1,32 @@
+.hero {
+  min-height: 100vh;
+  margin-top: -100px;
+  justify-content: flex-start;
+  padding: 2rem 10rem;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.text {
+  width: 30rem;
+}
+
+.intro {
+  color: #000000;
+}
+
+.description {
+  margin-top: -440px;
+  font-size: 1.75rem;
+  line-height: 1.5;
+  color: #000000;
+  font-weight: 400;
+}
+
+.highlight {
+  background-color: #eaeaea;
+  color: #2d2d2d;
+}
+
+.hero-image {
+  margin-left: -90px;
+  width: 2000px;
+}
