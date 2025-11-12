@@ -1,4 +1,4 @@
-// colors
+// 🎨 Colors
 $darkGreen: #5c8d89;
 $green: #74b49b;
 $lightGreen: #a7d7c5;
@@ -8,10 +8,14 @@ $white: #ffffff;
 $lightGrey: #f2f2f2;
 $coolPurple: #673ab7;
 
-// font family
-
+// ✍️ Font Weights
 $lightFont: 600;
 $heavyFont: 800;
 
-// fonts
+// 🧠 Font Sizes (example scaling)
 $logoFont: calc(1.25 * 31.42px);
+
+// ✨ You can even add more later:
+$baseFontSize: 16px;
+$transitionFast: 0.3s ease;
+$transitionSlow: 0.6s ease;

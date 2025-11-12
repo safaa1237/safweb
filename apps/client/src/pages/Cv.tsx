@@ -1,18 +1,14 @@
-import AboutSection from "../components/AboutSection";
-import EducationSection from "../components/EducationSection";
-import ExperienceSection from "../components/ExperienceSection";
-import HeroSection from "../components/HeroSection";
 import "../styles/cv.scss";
+import HeroSection from "../components/HeroSection";
+import ProfileSkills from "../components/ProfileSkills";
 
 const Cv = () => {
-    return (
-        <div className="overflow-y-auto">
-            <HeroSection />
-            <AboutSection />
-            <ExperienceSection />
-            <EducationSection />
-        </div>
-    );
+  return (
+    <div className="cvWrapper">
+      <HeroSection />
+      <ProfileSkills />
+    </div>
+  );
 };
 
 export default Cv;

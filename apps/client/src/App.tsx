@@ -5,30 +5,36 @@ import Landing from "./pages/Landing";
 import ThemeToggle from "./components/ThemeToggle";
 import Cv from "./pages/Cv";
 import { useEffect } from "react";
-import { useAppSelector } from "./store/hooks";
 
 function App() {
-    useEffect(() => {
-        const storeTheme = localStorage.getItem("theme");
-        if (storeTheme === "dark") {
-            document.documentElement.classList.add("dark");
-        } else {
-            document.documentElement.classList.remove("dark");
-        }
-    }, []);
+  useEffect(() => {
+    const storeTheme = localStorage.getItem("theme");
+    if (storeTheme === "dark") {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  }, []);
 
-    return (
-        <Router>
-            <div className="App">
-                <Sidebar />
-                <ThemeToggle />
-                <Routes>
-                    <Route path="/" element={<Landing />} />
-                    <Route path="/cv" element={<Cv />} />
-                </Routes>
-            </div>
-        </Router>
-    );
+  return (
+    <div className=" App flex min-h-screen">
+      <Router>
+        <div className="w-64">
+          <Sidebar />
+        </div>
+
+        <div>
+          <div className="flex-1 overflow-y-auto">
+            <ThemeToggle />
+            <Routes>
+              <Route path="/" element={<Landing />} />
+              <Route path="/cv" element={<Cv />} />
+            </Routes>
+          </div>
+        </div>
+      </Router>
+    </div>
+  );
 }
 
 export default App;
