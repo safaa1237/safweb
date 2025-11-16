@@ -1,4 +1,5 @@
 .profileSkills {
+  margin-top: -200px;
   padding: 6rem 8rem;
   color: #222;
   box-sizing: border-box;
@@ -11,13 +12,13 @@
 .sectionTitle {
   font-size: 2.5rem;
   font-weight: 600;
-  margin-bottom: 1.5rem;
   color: #000;
   font-family: "Playfair Display", serif;
   text-align: left;
 }
 
 .profileText {
+  text-align: left;
   max-width: 800px;
   line-height: 1.8;
   font-size: 1.1rem;
@@ -27,44 +28,17 @@
 .techStackWrapper {
   display: block;
   width: 100%;
+  margin-left: -50px;
   overflow: hidden;
   position: relative;
-  z-index: 1;
 }
 
 .skillsGrid {
   padding: 1rem 1rem;
+  display: center;
+  margin-left: 100px;
   display: grid;
   grid-template-columns: repeat(4, 25rem);
-}
-
-.skillCard {
-  max-width: 300px;
-  background: #fff;
-  border-radius: 8px;
-  padding: 2rem;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
-}
-
-.skillCard:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-}
-
-.skillTitle {
-  font-weight: 600;
-  font-size: 1.2rem;
-  margin-bottom: 0.8rem;
-  color: #111;
-}
-
-.skillDesc {
-  color: #555;
-  font-size: 0.95rem;
-  line-height: 1.6;
 }
 
 @media (max-width: 900px) {

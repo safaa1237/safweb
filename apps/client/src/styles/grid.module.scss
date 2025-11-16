@@ -1,0 +1,32 @@
+.skillTitle {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #111;
+}
+
+.skillDesc {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.skillCard {
+  max-width: 300px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.skillCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 900px) {
+  .skillsGrid {
+    gap: 2rem;
+  }
+}

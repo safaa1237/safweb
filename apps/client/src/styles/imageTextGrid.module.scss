@@ -1,0 +1,50 @@
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2.5rem;
+  max-width: 1000px;
+  margin-left: 30rem;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .gridContainer {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.imageBlock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageBlock img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.textBlock h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.75rem;
+}
+
+.textBlock p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  white-space: pre-line;
+}

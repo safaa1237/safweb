@@ -1,23 +1,24 @@
 import styles from "../styles/profileskills.module.css";
+import Grid from "./grid";
 import TechStackMarquee from "./TechStackMarquee";
 
 const ProfileSkills = () => {
   const skills = [
     {
-      title: "Amplify Insights",
-      desc: "Unlock data-driven decisions with comprehensive analytics, revealing key opportunities for strategic regional growth.",
+      title: "Languages",
+      desc: "Java, JavaScript, TypeScript",
     },
     {
-      title: "Control Your Global Presence",
-      desc: "Manage and track satellite offices, ensuring consistent performance and streamlined operations everywhere.",
+      title: "Backend/Databases",
+      desc: "Spring Boot, Java EE, NestJS, telemetry, MySQL, Oracle, MongoDB, Redis",
     },
     {
-      title: "Remove Language Barriers",
-      desc: "Adapt to diverse markets with built-in localization for clear communication and enhanced user experience.",
+      title: "Frontend",
+      desc: "ReactJS, Vue.js, Next.js, Tailwind",
     },
     {
-      title: "Visualize Growth",
-      desc: "Generate precise, visually compelling reports that illustrate your growth trajectories across all regions.",
+      title: "Cloud & DevOps",
+      desc: " Kubernetes, AWS, Docker, Helm, Kustomize, Prometheus, Grafana, Jenkins,Git",
     },
   ];
 
@@ -26,11 +27,17 @@ const ProfileSkills = () => {
       <div className={styles.profileSection}>
         <h2 className={styles.sectionTitle}>Profile:</h2>
         <p className={styles.profileText}>
-          Full Stack Software Engineer with 4+ years of experience designing and
-          building scalable, high-performance systems across frontend, backend,
-          and cloud infrastructure. Skilled in delivering reliable, well-tested
-          software in agile teams, with a strong interest in automation,
-          architecture, and developer experience.
+
+        Full Stack Software
+          Engineer with 4+ years of experience building scalable, real-time, and
+          data-intensive systems across backend, frontend, and cloud
+          infrastructure. Strong expertise in Java, Node.js, and TypeScript with
+          hands-on experience designing microservices, event-driven
+          architectures, and low-latency data pipelines. Skilled in building
+          production systems running on Kubernetes with high availability,
+          robust monitoring, and automated CI/CD workflows.
+
+   
         </p>
       </div>
 
@@ -41,10 +48,7 @@ const ProfileSkills = () => {
         </div>
         <div className={styles.skillsGrid}>
           {skills.map((skill, i) => (
-            <div key={i} className={styles.skillCard}>
-              <h3 className={styles.skillTitle}>{skill.title}</h3>
-              <p className={styles.skillDesc}>{skill.desc}</p>
-            </div>
+            <Grid skill={skill} />
           ))}
         </div>
       </div>
